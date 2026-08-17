@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payment | EV Charging System</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>⚡ EV Charge</h2>
+
+</div>
+
+<ul>
+
+<li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+<li><a href="stations.html"><i class="fas fa-charging-station"></i> Stations</a></li>
+
+<li><a href="booking.html"><i class="fas fa-calendar-check"></i> Booking</a></li>
+
+<li><a href="payment.html" class="active"><i class="fas fa-credit-card"></i> Payment</a></li>
+
+<li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+
+<li><a href="history.html"><i class="fas fa-history"></i> History</a></li>
+
+<li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+
+<li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+
+<li><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+
+</ul>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="main">
+
+<div class="header">
+
+<h1>Payment Gateway</h1>
+
+</div>
+
+<!-- Booking Summary -->
+
+<div class="form-container">
+
+<h2>Booking Summary</h2>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Booking ID</label>
+
+<input
+type="text"
+id="bookingId"
+value="BK1001"
+readonly>
+
+</div>
+
+<div class="input-group">
+
+<label>Customer Name</label>
+
+<input
+type="text"
+id="customerName"
+value="Vimala"
+readonly>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Charging Station</label>
+
+<input
+type="text"
+id="stationName"
+value="Chennai Central EV Hub"
+readonly>
+
+</div>
+
+<div class="input-group">
+
+<label>Charging Duration</label>
+
+<input
+type="text"
+id="duration"
+value="2 Hours"
+readonly>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Bill Details -->
+
+<div class="table-section">
+
+<h2>Bill Details</h2>
+
+<table>
+
+<tr>
+
+<th>Description</th>
+
+<th>Amount</th>
+
+</tr>
+
+<tr>
+
+<td>Charging Cost</td>
+
+<td>₹400</td>
+
+</tr>
+
+<tr>
+
+<td>GST (18%)</td>
+
+<td>₹72</td>
+
+</tr>
+
+<tr>
+
+<td>Service Charge</td>
+
+<td>₹28</td>
+
+</tr>
+
+<tr>
+
+<th>Total Amount</th>
+
+<th id="totalAmount">₹500</th>
+
+</tr>
+
+</table>
+
+</div>
+
+<!-- Payment Form -->
+
+<div class="form-container">
+
+<h2>Payment Details</h2>
+
+<form id="paymentForm">
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Payment Method</label>
+
+<select id="paymentMethod">
+
+<option>Credit Card</option>
+
+<option>Debit Card</option>
+
+<option>UPI</option>
+
+<option>Net Banking</option>
+
+<option>Wallet</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Amount</label>
+
+<input
+type="text"
+id="amount"
+value="500"
+readonly>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Card Holder Name</label>
+
+<input
+type="text"
+id="cardHolder"
+placeholder="Enter Card Holder Name">
+
+</div>
+
+<div class="input-group">
+
+<label>Card Number</label>
+
+<input
+type="text"
+id="cardNumber"
+placeholder="1234 5678 9012 3456">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Expiry Date</label>
+
+<input
+type="month"
+id="expiryDate">
+
+</div>
+
+<div class="input-group">
+
+<label>CVV</label>
+
+<input
+type="password"
+id="cvv"
+maxlength="3">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>UPI ID</label>
+
+<input
+type="text"
+id="upiId"
+placeholder="example@upi">
+
+</div>
+
+<div class="input-group">
+
+<label>Coupon Code</label>
+
+<input
+type="text"
+id="coupon"
+placeholder="Optional">
+
+</div>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+<input
+type="checkbox"
+id="terms">
+
+I agree to the Terms & Conditions
+
+</label>
+
+</div>
+
+<div class="button-group">
+
+<button
+type="submit"
+id="payNowBtn">
+
+Pay Now
+
+</button>
+
+<button
+type="button"
+id="receiptBtn">
+
+Download Receipt
+
+</button>
+
+<button
+type="reset">
+
+Clear
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Charging Stations</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>⚡ EV Charge</h2>
+
+</div>
+
+<ul>
+
+<li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+<li><a href="stations.html" class="active"><i class="fas fa-charging-station"></i> Stations</a></li>
+
+<li><a href="booking.html"><i class="fas fa-calendar-check"></i> Booking</a></li>
+
+<li><a href="payment.html"><i class="fas fa-credit-card"></i> Payment</a></li>
+
+<li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+
+<li><a href="history.html"><i class="fas fa-history"></i> History</a></li>
+
+<li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+
+<li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+
+<li><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+
+</ul>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="main">
+
+<div class="header">
+
+<h1>EV Charging Stations</h1>
+
+</div>
+
+<!-- Search Form -->
+
+<div class="form-container">
+
+<h2>Search Charging Station</h2>
+
+<form id="stationSearchForm">
+
+<div class="row">
+
+<div class="input-group">
+
+<label>City</label>
+
+<select id="city">
+
+<option>Select City</option>
+
+<option>Chennai</option>
+
+<option>Coimbatore</option>
+
+<option>Madurai</option>
+
+<option>Trichy</option>
+
+<option>Salem</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Area</label>
+
+<input
+type="text"
+id="area"
+placeholder="Enter Area">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Charger Type</label>
+
+<select id="chargerType">
+
+<option>AC Charger</option>
+
+<option>DC Fast Charger</option>
+
+<option>Ultra Fast Charger</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Connector Type</label>
+
+<select id="connectorType">
+
+<option>CCS2</option>
+
+<option>CHAdeMO</option>
+
+<option>Type-2</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="button-group">
+
+<button type="submit" id="searchBtn">
+
+Search Station
+
+</button>
+
+<button type="reset">
+
+Clear
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<!-- Available Stations -->
+
+<div class="table-section">
+
+<h2>Available Charging Stations</h2>
+
+<table id="stationTable">
+
+<tr>
+
+<th>Station ID</th>
+
+<th>Station Name</th>
+
+<th>Location</th>
+
+<th>Charger</th>
+
+<th>Available Slots</th>
+
+<th>Price</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>ST101</td>
+
+<td>Chennai Central EV Hub</td>
+
+<td>Chennai</td>
+
+<td>DC Fast</td>
+
+<td>8</td>
+
+<td>₹18/kWh</td>
+
+<td>Available</td>
+
+</tr>
+
+<tr>
+
+<td>ST102</td>
+
+<td>Tambaram Charge Point</td>
+
+<td>Tambaram</td>
+
+<td>AC</td>
+
+<td>5</td>
+
+<td>₹15/kWh</td>
+
+<td>Available</td>
+
+</tr>
+
+<tr>
+
+<td>ST103</td>
+
+<td>Guindy Super Charger</td>
+
+<td>Guindy</td>
+
+<td>Ultra Fast</td>
+
+<td>2</td>
+
+<td>₹22/kWh</td>
+
+<td>Busy</td>
+
+</tr>
+
+<tr>
+
+<td>ST104</td>
+
+<td>Anna Nagar EV Station</td>
+
+<td>Anna Nagar</td>
+
+<td>DC Fast</td>
+
+<td>6</td>
+
+<td>₹19/kWh</td>
+
+<td>Available</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<!-- Station Cards -->
+
+<div class="cards">
+
+<div class="card">
+
+<h2>Chennai Central EV Hub</h2>
+
+<p><b>Distance :</b> 2.5 km</p>
+
+<p><b>Slots :</b> 8 Available</p>
+
+<p><b>Charging :</b> DC Fast</p>
+
+<p><b>Price :</b> ₹18 / kWh</p>
+
+<button
+id="bookStation1"
+onclick="location.href='booking.html'">
+
+Book Now
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Tambaram Charge Point</h2>
+
+<p><b>Distance :</b> 5 km</p>
+
+<p><b>Slots :</b> 5 Available</p>
+
+<p><b>Charging :</b> AC Charger</p>
+
+<p><b>Price :</b> ₹15 / kWh</p>
+
+<button
+id="bookStation2"
+onclick="location.href='booking.html'">
+
+Book Now
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Guindy Super Charger</h2>
+
+<p><b>Distance :</b> 7 km</p>
+
+<p><b>Slots :</b> 2 Available</p>
+
+<p><b>Charging :</b> Ultra Fast</p>
+
+<p><b>Price :</b> ₹22 / kWh</p>
+
+<button
+id="bookStation3"
+onclick="location.href='booking.html'">
+
+Book Now
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

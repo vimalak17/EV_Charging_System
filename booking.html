@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Charging Slot</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        <h2>⚡ EV Charge</h2>
+    </div>
+
+    <ul>
+
+        <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+        <li><a href="stations.html"><i class="fas fa-charging-station"></i> Stations</a></li>
+
+        <li><a href="booking.html" class="active"><i class="fas fa-calendar-check"></i> Booking</a></li>
+
+        <li><a href="payment.html"><i class="fas fa-credit-card"></i> Payment</a></li>
+
+        <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+
+        <li><a href="history.html"><i class="fas fa-history"></i> History</a></li>
+
+        <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+
+        <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+
+        <li><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="main">
+
+    <div class="header">
+
+        <h1>Book EV Charging Slot</h1>
+
+    </div>
+
+    <div class="form-container">
+
+        <form id="bookingForm">
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Booking ID</label>
+
+                    <input type="text"
+                           id="bookingId"
+                           value="BK1001"
+                           readonly>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Booking Date</label>
+
+                    <input type="date"
+                           id="bookingDate">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Customer Name</label>
+
+                    <input type="text"
+                           id="customerName"
+                           placeholder="Enter Customer Name">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Mobile Number</label>
+
+                    <input type="tel"
+                           id="mobileNumber"
+                           placeholder="Enter Mobile Number">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Email</label>
+
+                    <input type="email"
+                           id="email"
+                           placeholder="Enter Email">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Vehicle Number</label>
+
+                    <input type="text"
+                           id="vehicleNumber"
+                           placeholder="TN 01 AB 1234">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Vehicle Model</label>
+
+                    <input type="text"
+                           id="vehicleModel"
+                           placeholder="Tata Nexon EV">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Battery Capacity (kWh)</label>
+
+                    <input type="number"
+                           id="batteryCapacity">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Select Station</label>
+
+                    <select id="stationName">
+
+                        <option>Choose Station</option>
+
+                        <option>Chennai Central</option>
+
+                        <option>Tambaram</option>
+
+                        <option>Guindy</option>
+
+                        <option>Velachery</option>
+
+                        <option>Anna Nagar</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Charging Type</label>
+
+                    <select id="chargerType">
+
+                        <option>AC Charger</option>
+
+                        <option>DC Fast Charger</option>
+
+                        <option>Ultra Fast Charger</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Charging Time</label>
+
+                    <input type="time"
+                           id="chargingTime">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Duration</label>
+
+                    <select id="duration">
+
+                        <option>30 Minutes</option>
+
+                        <option>1 Hour</option>
+
+                        <option>2 Hours</option>
+
+                        <option>3 Hours</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Payment Method</label>
+
+                    <select id="paymentMethod">
+
+                        <option>UPI</option>
+
+                        <option>Credit Card</option>
+
+                        <option>Debit Card</option>
+
+                        <option>Wallet</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Total Amount (₹)</label>
+
+                    <input type="number"
+                           id="amount"
+                           value="450">
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Additional Notes</label>
+
+                <textarea id="notes"
+                          rows="4"
+                          placeholder="Enter any special request"></textarea>
+
+            </div>
+
+            <div class="button-group">
+
+                <button type="submit"
+                        id="confirmBookingBtn">
+
+                    Confirm Booking
+
+                </button>
+
+                <button type="reset"
+                        id="resetBookingBtn">
+
+                    Reset
+
+                </button>
+
+                <button type="button"
+                        onclick="location.href='dashboard.html'">
+
+                    Back
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

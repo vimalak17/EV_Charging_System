@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | EV Charging System</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <h2>⚡ EV Charge</h2>
+
+    </div>
+
+    <ul>
+
+        <li><a href="dashboard.html" id="dashboardMenu"><i class="fas fa-home"></i> Dashboard</a></li>
+
+        <li><a href="stations.html" id="stationMenu"><i class="fas fa-charging-station"></i> Stations</a></li>
+
+        <li><a href="booking.html" id="bookingMenu"><i class="fas fa-calendar-check"></i> Booking</a></li>
+
+        <li><a href="payment.html" id="paymentMenu"><i class="fas fa-credit-card"></i> Payment</a></li>
+
+        <li><a href="profile.html" id="profileMenu"><i class="fas fa-user"></i> Profile</a></li>
+
+        <li><a href="history.html"><i class="fas fa-history"></i> History</a></li>
+
+        <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+
+        <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+
+        <li><a href="login.html" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="main">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <h1>Dashboard</h1>
+
+        <div class="user">
+
+            <i class="fas fa-user-circle"></i>
+
+            <span id="usernameDisplay">Welcome, Admin</span>
+
+        </div>
+
+    </div>
+
+    <!-- Dashboard Cards -->
+
+    <div class="cards">
+
+        <div class="card">
+
+            <i class="fas fa-charging-station"></i>
+
+            <h2>125</h2>
+
+            <p>Charging Stations</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-calendar-check"></i>
+
+            <h2>28</h2>
+
+            <p>Bookings Today</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-battery-three-quarters"></i>
+
+            <h2>82%</h2>
+
+            <p>Battery Status</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-wallet"></i>
+
+            <h2>₹2,350</h2>
+
+            <p>Wallet Balance</p>
+
+        </div>
+
+    </div>
+
+    <!-- Battery Section -->
+
+    <div class="status-section">
+
+        <div class="status-box">
+
+            <h2>Vehicle Battery</h2>
+
+            <progress value="82" max="100"></progress>
+
+            <p>Battery Level : 82%</p>
+
+        </div>
+
+        <div class="status-box">
+
+            <h2>Nearest Station</h2>
+
+            <p>EV Fast Charge - Chennai</p>
+
+            <p>Distance : 2.5 km</p>
+
+            <p>Available Slots : 6</p>
+
+        </div>
+
+    </div>
+
+    <!-- Quick Actions -->
+
+    <div class="actions">
+
+        <button onclick="location.href='stations.html'" id="findStationBtn">
+
+            Find Station
+
+        </button>
+
+        <button onclick="location.href='booking.html'" id="bookNowBtn">
+
+            Book Slot
+
+        </button>
+
+        <button onclick="location.href='payment.html'" id="payBtn">
+
+            Make Payment
+
+        </button>
+
+    </div>
+
+    <!-- Recent Bookings -->
+
+    <div class="table-section">
+
+        <h2>Recent Bookings</h2>
+
+        <table id="bookingTable">
+
+            <tr>
+
+                <th>Booking ID</th>
+
+                <th>Station</th>
+
+                <th>Date</th>
+
+                <th>Time</th>
+
+                <th>Status</th>
+
+            </tr>
+
+            <tr>
+
+                <td>BK101</td>
+
+                <td>Chennai Central</td>
+
+                <td>12-Aug-2026</td>
+
+                <td>10:30 AM</td>
+
+                <td>Completed</td>
+
+            </tr>
+
+            <tr>
+
+                <td>BK102</td>
+
+                <td>Tambaram</td>
+
+                <td>15-Aug-2026</td>
+
+                <td>03:00 PM</td>
+
+                <td>Upcoming</td>
+
+            </tr>
+
+            <tr>
+
+                <td>BK103</td>
+
+                <td>Guindy</td>
+
+                <td>18-Aug-2026</td>
+
+                <td>09:00 AM</td>
+
+                <td>Cancelled</td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
