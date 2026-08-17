@@ -1,0 +1,15 @@
+# EV Charging System - Git Workflow
+
+## Project Objective
+
+The Intelligent Electric Vehicle Charging Network Management System
+helps monitor charging stations, manage charger availability,
+support booking, and improve the EV charging experience.
+
+## Git Branching Strategy
+
+- main - stable version
+- develop - development version
+- feature branches - individual features
+- release branches - preparation for releases
+- hotfix branches - urgent fixes
