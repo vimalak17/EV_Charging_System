@@ -13,3 +13,8 @@ support booking, and improve the EV charging experience.
 - feature branches - individual features
 - release branches - preparation for releases
 - hotfix branches - urgent fixes
+
+## Charger Booking
+
+The system supports charger booking functionality to help users
+select and reserve available charging stations.
